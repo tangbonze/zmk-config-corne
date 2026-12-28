@@ -169,6 +169,6 @@ layers:
   - $$mdi:progress-download$$
   - {t: '$$mdi:toggle-switch$$', h: '$$mdi:bluetooth$$', s: '$$mdi:usb$$', type: held}
   - $$mdi:lock-open-variant-outline$$
-  - {t: '$$mdi:transfer$$', type: trans}
-  - {type: held}
   - default
+  - {type: held}
+  - $$mdi:progress-download$$
