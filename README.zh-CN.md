@@ -52,8 +52,8 @@
 ## 使用 Vial（ZMK-Vial）
 
 1. 分别刷入左右手固件（左手 = 主机，右手 = 从机）。
-2. 用 **USB** 连接**左手**（`Corne Vial`），打开 [Vial](https://vial.rocks/) 或 Vial 桌面客户端。 若需无线改键，配对蓝牙后可在支持 BLE 的 Vial 桌面版点击 **Connect Bluetooth**（已开启 `CONFIG_FT_VIAL_BLE=y`）。
-- **键盘名称：** `Corne Vial`（使用 `tangbonze/zmk-vial` 内置的 `corne_ft` 定义）
+2. 用 **USB** 连接**左手**（`Corne by Keebnerd`），打开 [Vial](https://vial.rocks/) 或 Vial 桌面客户端。 若需无线改键，配对蓝牙后可在支持 BLE 的 Vial 桌面版点击 **Connect Bluetooth**（已开启 `CONFIG_FT_VIAL_BLE=y`）。
+- **键盘名称：** `Corne by Keebnerd`（蓝牙名：`Corne`，USB 厂商名：`Keebnerd`；定义文件：`config/ft_vial/corne_ft/ft_vial_keyboard.h`）
 - **解锁组合键：** Vial 提示解锁时，按住左手左上角两颗键（`TAB` 和 `Q`）
 
 ### Vial 功能

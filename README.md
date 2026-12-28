@@ -52,8 +52,8 @@ Download from **GitHub Actions → latest run → Artifacts → `zmk-firmware`**
 ## Using Vial (ZMK-Vial)
 
 1. Flash both halves (left = central, right = peripheral).
-2. Connect the **left half** (`Corne Vial`) over **USB** and open [Vial](https://vial.rocks/) or the Vial desktop app. For wireless editing, pair over Bluetooth and click **Connect Bluetooth** in a BLE-capable Vial desktop build (`CONFIG_FT_VIAL_BLE=y`).
-- **Keyboard name:** `Corne Vial` (uses built-in `corne_ft` definition from `tangbonze/zmk-vial`)
+2. Connect the **left half** (`Corne by Keebnerd`) over **USB** and open [Vial](https://vial.rocks/) or the Vial desktop app. For wireless editing, pair over Bluetooth and click **Connect Bluetooth** in a BLE-capable Vial desktop build (`CONFIG_FT_VIAL_BLE=y`).
+- **Keyboard name:** `Corne by Keebnerd` (BLE: `Corne`, USB manufacturer: `Keebnerd`; definition: `config/ft_vial/corne_ft/ft_vial_keyboard.h`)
 - **Unlock combo:** Hold the two top-left keys on the left half (`TAB` and `Q`) when Vial asks to unlock
 
 ### Vial Features
